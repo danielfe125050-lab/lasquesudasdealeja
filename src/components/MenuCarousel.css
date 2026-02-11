@@ -1,0 +1,6 @@
+/* MenuCarousel.css - Optional custom styles */
+.swiper-3d .swiper-slide-shadow-left,
+.swiper-3d .swiper-slide-shadow-right {
+    background-image: none !important;
+    /* Remove dark overlay if preferred, or keep for depth */
+}
